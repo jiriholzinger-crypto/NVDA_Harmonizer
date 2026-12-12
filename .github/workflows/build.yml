@@ -1,0 +1,98 @@
+# Harmonizer for NVDA - continuous integration and releases
+#
+# * every push / pull request: tests on Python 3.11 (32-bit NVDA) and 3.13 (64-bit NVDA 2026),
+#   then the add-on is built and attached to the run as an artifact
+# * push of a tag v1.2.3: the same, plus a GitHub release with the .nvda-addon,
+#   its SHA256 (needed for the NVDA Add-on Store) and notes from changelog.md
+# * "Run workflow" button: build a test package with any version number
+
+name: Build and release
+
+on:
+  push:
+    branches: ["**"]
+    tags: ["v*"]
+  pull_request:
+  workflow_dispatch:
+    inputs:
+      version:
+        description: "Version for a test build (empty = version from manifest.ini)"
+        required: false
+        default: ""
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    name: Tests (Python ${{ matrix.python }})
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        python: ["3.11", "3.13"]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python }}
+      - name: Install test dependencies
+        run: pip install -r requirements-dev.txt
+      - name: Check syntax
+        run: python -m compileall -q addon buildTools tests
+      - name: Run tests
+        run: python tests/run_tests.py
+
+  build:
+    name: Build add-on
+    needs: test
+    runs-on: ubuntu-latest
+    outputs:
+      version: ${{ steps.build.outputs.version }}
+      sha256: ${{ steps.build.outputs.sha256 }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Check that the tag matches manifest.ini
+        if: startsWith(github.ref, 'refs/tags/v')
+        run: python buildTools/release.py --check-tag "${GITHUB_REF_NAME}"
+      - name: Build
+        id: build
+        run: python buildTools/build.py --strict ${{ github.event.inputs.version && format('--version {0}', github.event.inputs.version) || '' }}
+      - name: Upload package
+        uses: actions/upload-artifact@v4
+        with:
+          name: harmonizer-${{ steps.build.outputs.version }}
+          path: |
+            dist/*.nvda-addon
+            dist/*.sha256
+            dist/*.pot
+          if-no-files-found: error
+
+  release:
+    name: Publish GitHub release
+    needs: build
+    if: startsWith(github.ref, 'refs/tags/v')
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with:
+          name: harmonizer-${{ needs.build.outputs.version }}
+          path: dist
+      - name: Release notes from changelog.md
+        run: python buildTools/release.py --notes "${{ needs.build.outputs.version }}" --sha256 "${{ needs.build.outputs.sha256 }}" > release-notes.md
+      - name: Create release
+        uses: softprops/action-gh-release@v2
+        with:
+          name: Harmonizer ${{ needs.build.outputs.version }}
+          body_path: release-notes.md
+          files: |
+            dist/*.nvda-addon
+            dist/*.sha256
+            dist/*.pot
+          fail_on_unmatched_files: true
