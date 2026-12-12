@@ -1,0 +1,14 @@
+# build output
+build/
+dist/
+*.nvda-addon
+*.mo
+addon/doc/
+# Python
+__pycache__/
+*.pyc
+# editors / OS
+.vscode/
+.idea/
+Thumbs.db
+desktop.ini
