@@ -1,0 +1,680 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: harmonizer\n"
+"Language: cs\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=3; plural=(n==1) ? 0 : (n>=2 && n<=4) ? 1 : 2;\n"
+
+msgid "Harmonizer"
+msgstr "Harmonizér"
+
+msgid "Turns the harmonizer on or off"
+msgstr "Zapne nebo vypne harmonizér"
+
+msgid "Harmonizer on"
+msgstr "Harmonizér zapnut"
+
+msgid "Harmonizer off"
+msgstr "Harmonizér vypnut"
+
+msgid "Switches to the next harmony preset"
+msgstr "Přepne na další preset harmonie"
+
+msgid "Switches to the previous harmony preset"
+msgstr "Přepne na předchozí preset harmonie"
+
+msgid "Switches to the next spatial environment"
+msgstr "Přepne na další prostorové prostředí"
+
+msgid "Switches to the previous spatial environment"
+msgstr "Přepne na předchozí prostorové prostředí"
+
+msgid "Switches to the next echo effect"
+msgstr "Přepne na další efekt ozvěny"
+
+msgid "Switches to the previous echo effect"
+msgstr "Přepne na předchozí efekt ozvěny"
+
+msgid "Reports the current harmony, environment and echo"
+msgstr "Oznámí aktuální harmonii, prostředí a ozvěnu"
+
+msgid "Harmonizer on. Harmony: {harmony}. Environment: {environment}. Echo: {echo}."
+msgstr "Harmonizér zapnut. Harmonie: {harmony}. Prostředí: {environment}. Ozvěna: {echo}."
+
+msgid "Harmonizer off. Harmony: {harmony}. Environment: {environment}. Echo: {echo}."
+msgstr "Harmonizér vypnut. Harmonie: {harmony}. Prostředí: {environment}. Ozvěna: {echo}."
+
+msgid "Opens the harmonizer settings"
+msgstr "Otevře nastavení harmonizéru"
+
+msgid "Original voice only (no harmony)"
+msgstr "Jen původní hlas (bez harmonie)"
+
+msgid "Double voice (unison doubling)"
+msgstr "Zdvojený hlas (unisono)"
+
+msgid "Wide double voice (left and right)"
+msgstr "Široký zdvojený hlas (vlevo a vpravo)"
+
+msgid "Unison choir (ensemble)"
+msgstr "Sbor v unisonu (ansámbl)"
+
+msgid "Two voices: octave up"
+msgstr "Dvojhlas: oktáva nahoru"
+
+msgid "Two voices: octave down"
+msgstr "Dvojhlas: oktáva dolů"
+
+msgid "Three voices: octave up and down"
+msgstr "Trojhlas: oktáva nahoru i dolů"
+
+msgid "Two voices: major third up"
+msgstr "Dvojhlas: velká tercie nahoru"
+
+msgid "Two voices: minor third up"
+msgstr "Dvojhlas: malá tercie nahoru"
+
+msgid "Two voices: major third down"
+msgstr "Dvojhlas: velká tercie dolů"
+
+msgid "Two voices: minor third down"
+msgstr "Dvojhlas: malá tercie dolů"
+
+msgid "Three voices: thirds above and below"
+msgstr "Trojhlas: tercie nad i pod hlasem"
+
+msgid "Two voices: major second up"
+msgstr "Dvojhlas: velká sekunda nahoru"
+
+msgid "Two voices: perfect fourth up"
+msgstr "Dvojhlas: čistá kvarta nahoru"
+
+msgid "Two voices: perfect fourth down"
+msgstr "Dvojhlas: čistá kvarta dolů"
+
+msgid "Two voices: perfect fifth up"
+msgstr "Dvojhlas: čistá kvinta nahoru"
+
+msgid "Two voices: perfect fifth down"
+msgstr "Dvojhlas: čistá kvinta dolů"
+
+msgid "Two voices: minor sixth up"
+msgstr "Dvojhlas: malá sexta nahoru"
+
+msgid "Two voices: major sixth up"
+msgstr "Dvojhlas: velká sexta nahoru"
+
+msgid "Two voices: major sixth down"
+msgstr "Dvojhlas: velká sexta dolů"
+
+msgid "Two voices: minor seventh up"
+msgstr "Dvojhlas: malá septima nahoru"
+
+msgid "Two voices: tritone (devil's interval)"
+msgstr "Dvojhlas: tritón (ďáblův interval)"
+
+msgid "Two voices: tenth (third plus octave) up"
+msgstr "Dvojhlas: decima (tercie přes oktávu) nahoru"
+
+msgid "Triad: major chord"
+msgstr "Trojhlas: durový akord"
+
+msgid "Triad: minor chord"
+msgstr "Trojhlas: mollový akord"
+
+msgid "Triad: major chord below the voice"
+msgstr "Trojhlas: durový akord pod hlasem"
+
+msgid "Triad: minor chord below the voice"
+msgstr "Trojhlas: mollový akord pod hlasem"
+
+msgid "Triad: major chord, first inversion"
+msgstr "Trojhlas: durový sextakord (1. obrat)"
+
+msgid "Triad: major chord, second inversion"
+msgstr "Trojhlas: durový kvartsextakord (2. obrat)"
+
+msgid "Triad: diminished chord"
+msgstr "Trojhlas: zmenšený akord"
+
+msgid "Triad: augmented chord"
+msgstr "Trojhlas: zvětšený akord"
+
+msgid "Triad: suspended second (sus2)"
+msgstr "Trojhlas: akord se sekundou (sus2)"
+
+msgid "Triad: suspended fourth (sus4)"
+msgstr "Trojhlas: akord s kvartou (sus4)"
+
+msgid "Power chord (fifth and octave down)"
+msgstr "Power chord (kvinta a oktáva dolů)"
+
+msgid "Quartal chord (stacked fourths)"
+msgstr "Kvartový akord (kvarty nad sebou)"
+
+msgid "Quintal chord (stacked fifths)"
+msgstr "Kvintový akord (kvinty nad sebou)"
+
+msgid "Chord: major seventh (maj7)"
+msgstr "Akord: velký septakord (maj7)"
+
+msgid "Chord: minor seventh (m7)"
+msgstr "Akord: mollový septakord (m7)"
+
+msgid "Chord: dominant seventh (7)"
+msgstr "Akord: dominantní septakord (7)"
+
+msgid "Chord: diminished seventh"
+msgstr "Akord: zmenšený septakord"
+
+msgid "Chord: half-diminished (m7b5)"
+msgstr "Akord: malý zmenšený septakord (m7b5)"
+
+msgid "Chord: major sixth (6)"
+msgstr "Akord: durový se sextou (6)"
+
+msgid "Chord: added ninth (add9)"
+msgstr "Akord: s přidanou nónou (add9)"
+
+msgid "Chord: major ninth (maj9)"
+msgstr "Akord: velký nónový (maj9)"
+
+msgid "Chord: minor ninth (m9)"
+msgstr "Akord: mollový nónový (m9)"
+
+msgid "Chord: minor with added ninth"
+msgstr "Akord: mollový s přidanou nónou"
+
+msgid "Chord: open major voicing"
+msgstr "Akord: durový v rozložené poloze"
+
+msgid "Chord: jazz thirteenth"
+msgstr "Akord: jazzový tercdecimový"
+
+msgid "Cluster (seconds close together)"
+msgstr "Cluster (sekundy těsně u sebe)"
+
+msgid "Barbershop quartet"
+msgstr "Barbershopové kvarteto"
+
+msgid "Gregorian monks (octave and fifth down)"
+msgstr "Gregoriánští mniši (oktáva a kvinta dolů)"
+
+msgid "Deep male choir"
+msgstr "Hluboký mužský sbor"
+
+msgid "Angelic choir (high voices)"
+msgstr "Andělský sbor (vysoké hlasy)"
+
+msgid "Organ chord (octaves and fifths)"
+msgstr "Varhanní akord (oktávy a kvinty)"
+
+msgid "Robot chord (no vibrato)"
+msgstr "Robotický akord (bez vibrata)"
+
+msgid "Chipmunk trio"
+msgstr "Trio veverek"
+
+msgid "Giants (very deep voices)"
+msgstr "Obři (velmi hluboké hlasy)"
+
+msgid "Horror (tritone and minor second)"
+msgstr "Horor (tritón a malá sekunda)"
+
+msgid "Drunk choir (out of tune)"
+msgstr "Opilý sbor (rozladěný)"
+
+msgid "Bells (high octaves)"
+msgstr "Zvony (vysoké oktávy)"
+
+msgid "No space (dry sound, voices panned)"
+msgstr "Bez prostoru (suchý zvuk, hlasy rozmístěné)"
+
+msgid "Mono (everything in the centre)"
+msgstr "Mono (vše uprostřed)"
+
+msgid "Narrow stereo"
+msgstr "Úzké stereo"
+
+msgid "Wide stereo"
+msgstr "Široké stereo"
+
+msgid "Extra wide stereo"
+msgstr "Extra široké stereo"
+
+msgid "Headphones: binaural space"
+msgstr "Sluchátka: binaurální prostor"
+
+msgid "Headphones: 3D sphere"
+msgstr "Sluchátka: 3D koule"
+
+msgid "Small room"
+msgstr "Malá místnost"
+
+msgid "Living room"
+msgstr "Obývací pokoj"
+
+msgid "Recording studio"
+msgstr "Nahrávací studio"
+
+msgid "Bathroom (tiles)"
+msgstr "Koupelna (kachličky)"
+
+msgid "Plate reverb"
+msgstr "Deskový dozvuk (plate)"
+
+msgid "Music club"
+msgstr "Hudební klub"
+
+msgid "Concert hall"
+msgstr "Koncertní sál"
+
+msgid "Church"
+msgstr "Kostel"
+
+msgid "Cathedral"
+msgstr "Katedrála"
+
+msgid "Cave"
+msgstr "Jeskyně"
+
+msgid "Tunnel"
+msgstr "Tunel"
+
+msgid "Stadium"
+msgstr "Stadion"
+
+msgid "Canyon (distant echo)"
+msgstr "Kaňon (vzdálená ozvěna)"
+
+msgid "Mountains (echo bouncing left and right)"
+msgstr "Hory (ozvěna odráží zleva doprava)"
+
+msgid "Forest"
+msgstr "Les"
+
+msgid "Slapback echo"
+msgstr "Krátká ozvěna (slapback)"
+
+msgid "Ping-pong echo"
+msgstr "Ping-pong ozvěna"
+
+msgid "Outer space (endless)"
+msgstr "Vesmír (nekonečný)"
+
+msgid "Underwater"
+msgstr "Pod vodou"
+
+msgid "Behind the wall"
+msgstr "Za zdí"
+
+msgid "Far away"
+msgstr "V dálce"
+
+msgid "Voices circling around (slow)"
+msgstr "Hlasy krouží kolem (pomalu)"
+
+msgid "Whirlwind (fast rotation)"
+msgstr "Vír (rychlé otáčení)"
+
+msgid "No echo"
+msgstr "Bez ozvěny"
+
+msgid "Short echo"
+msgstr "Krátká ozvěna"
+
+msgid "Medium echo"
+msgstr "Střední ozvěna"
+
+msgid "Long echo"
+msgstr "Dlouhá ozvěna"
+
+msgid "Slapback (one quick repeat)"
+msgstr "Slapback (jedno rychlé zopakování)"
+
+msgid "Haas doubling (widens to the sides)"
+msgstr "Haasovo zdvojení (rozšíří hlas do stran)"
+
+msgid "Wide stereo echo"
+msgstr "Široká stereo ozvěna"
+
+msgid "Echo in a valley"
+msgstr "Ozvěna v údolí"
+
+msgid "Deep well"
+msgstr "Hluboká studna"
+
+msgid "Ping-pong echo, fast"
+msgstr "Ping-pong ozvěna, rychlá"
+
+msgid "Ping-pong echo, slow"
+msgstr "Ping-pong ozvěna, pomalá"
+
+msgid "Triplet rhythm echo"
+msgstr "Ozvěna v rytmu triol"
+
+msgid "Dotted rhythm echo"
+msgstr "Ozvěna v tečkovaném rytmu"
+
+msgid "Bouncing ball (faster and faster)"
+msgstr "Skákající míček (stále rychleji)"
+
+msgid "Stutter (rapid repeats)"
+msgstr "Koktání (rychlá opakování)"
+
+msgid "Tape echo (wow and warm tone)"
+msgstr "Pásková ozvěna (kolísání a teplý zvuk)"
+
+msgid "Space echo with three tape heads"
+msgstr "Space echo se třemi páskovými hlavami"
+
+msgid "Dub delay (dark, long, left and right)"
+msgstr "Dub delay (tmavá, dlouhá, vlevo a vpravo)"
+
+msgid "Analog bucket brigade echo"
+msgstr "Analogová ozvěna (BBD)"
+
+msgid "Telephone echo (thin sound)"
+msgstr "Telefonní ozvěna (tenký zvuk)"
+
+msgid "Old radio echo"
+msgstr "Ozvěna starého rádia"
+
+msgid "Metallic echo (comb filter)"
+msgstr "Kovová ozvěna (hřebenový filtr)"
+
+msgid "Echo in a tube"
+msgstr "Ozvěna v trubce"
+
+msgid "Endless echo"
+msgstr "Nekonečná ozvěna"
+
+msgid "Rising echo (an octave higher each time)"
+msgstr "Stoupající ozvěna (pokaždé o oktávu výš)"
+
+msgid "Falling echo (an octave lower each time)"
+msgstr "Klesající ozvěna (pokaždé o oktávu níž)"
+
+msgid "Echo rising in fifths"
+msgstr "Ozvěna stoupající v kvintách"
+
+msgid "Echo rising in thirds"
+msgstr "Ozvěna stoupající v terciích"
+
+msgid "Echo falling in minor thirds"
+msgstr "Ozvěna klesající v malých terciích"
+
+msgid "Canon (voice repeats an octave higher)"
+msgstr "Kánon (hlas se zopakuje o oktávu výš)"
+
+msgid "Shimmer (bright rising tail)"
+msgstr "Shimmer (jasné stoupající doznívání)"
+
+msgid "off"
+msgstr "vypnuto"
+
+msgid "simple echo"
+msgstr "jednoduchá ozvěna"
+
+msgid "ping-pong"
+msgstr "ping-pong"
+
+msgid "three tape heads"
+msgstr "tři páskové hlavy"
+
+msgid "triplet rhythm"
+msgstr "rytmus triol"
+
+msgid "dotted rhythm"
+msgstr "tečkovaný rytmus"
+
+msgid "bouncing ball"
+msgstr "skákající míček"
+
+msgid "{name} (custom)"
+msgstr "{name} (vlastní)"
+
+msgid "unison"
+msgstr "unisono"
+
+msgid "minor second"
+msgstr "malá sekunda"
+
+msgid "major second"
+msgstr "velká sekunda"
+
+msgid "minor third"
+msgstr "malá tercie"
+
+msgid "major third"
+msgstr "velká tercie"
+
+msgid "perfect fourth"
+msgstr "čistá kvarta"
+
+msgid "tritone"
+msgstr "tritón"
+
+msgid "perfect fifth"
+msgstr "čistá kvinta"
+
+msgid "minor sixth"
+msgstr "malá sexta"
+
+msgid "major sixth"
+msgstr "velká sexta"
+
+msgid "minor seventh"
+msgstr "malá septima"
+
+msgid "major seventh"
+msgstr "velká septima"
+
+msgid "octave"
+msgstr "oktáva"
+
+msgid "{n} octaves"
+msgstr "{n} oktávy"
+
+msgid "{interval} plus {n} octave(s)"
+msgstr "{interval} plus oktávy: {n}"
+
+msgid "{interval} up"
+msgstr "{interval} nahoru"
+
+msgid "{interval} down"
+msgstr "{interval} dolů"
+
+msgid "Voice {n}: {state}"
+msgstr "Hlas {n}: {state}"
+
+msgid "&Interval in semitones (+ up, - down):"
+msgstr "&Interval v půltónech (+ nahoru, - dolů):"
+
+msgid "Fine tuning in &cents:"
+msgstr "Jemné ladění v &centech:"
+
+msgid "Voice vol&ume (%):"
+msgstr "&Hlasitost hlasu (%):"
+
+msgid "Voice &position (-100 left, 0 centre, 100 right):"
+msgstr "&Poloha hlasu (-100 vlevo, 0 uprostřed, 100 vpravo):"
+
+msgid "Voice &delay (ms):"
+msgstr "&Zpoždění hlasu (ms):"
+
+msgid "Vi&brato / natural wobble (cents):"
+msgstr "Vi&brato / přirozené kolísání (centy):"
+
+msgid "Direct sound level (%):"
+msgstr "Úroveň přímého zvuku (%):"
+
+msgid "&Reverb amount (%):"
+msgstr "Množství &dozvuku (%):"
+
+msgid "Room si&ze (%):"
+msgstr "Veli&kost místnosti (%):"
+
+msgid "Reverb damping - darker sound (%):"
+msgstr "Tlumení dozvuku – tmavší zvuk (%):"
+
+msgid "Reverb pre-delay (ms):"
+msgstr "Předzpoždění dozvuku (ms):"
+
+msgid "Early reflections from walls (%):"
+msgstr "Rané odrazy od stěn (%):"
+
+msgid "Stereo &width (%):"
+msgstr "Šíře &sterea (%):"
+
+msgid "Voice spread in space (%):"
+msgstr "Rozprostření hlasů v prostoru (%):"
+
+msgid "Voice rotation speed (0 = off):"
+msgstr "Rychlost kroužení hlasů (0 = vypnuto):"
+
+msgid "Echo delay (ms, 0 = off):"
+msgstr "Zpoždění ozvěny (ms, 0 = vypnuto):"
+
+msgid "Echo repeats (feedback %):"
+msgstr "Opakování ozvěny (zpětná vazba %):"
+
+msgid "Echo level (%):"
+msgstr "Hlasitost ozvěny (%):"
+
+msgid "Low-pass filter (Hz, 0 = off):"
+msgstr "Dolní propust (Hz, 0 = vypnuto):"
+
+msgid "Echo &time (ms):"
+msgstr "Č&as ozvěny (ms):"
+
+msgid "Echo repeats - feedback (%):"
+msgstr "Opakování ozvěny – zpětná vazba (%):"
+
+msgid "Echo volume (%):"
+msgstr "Hlasitost ozvěny (%):"
+
+msgid "Right channel echo offset (ms):"
+msgstr "Posun ozvěny v pravém kanálu (ms):"
+
+msgid "Echo tone: low-pass, darker (Hz, 0 = off):"
+msgstr "Barva ozvěny: dolní propust, tmavší (Hz, 0 = vypnuto):"
+
+msgid "Echo tone: high-pass, thinner (Hz, 0 = off):"
+msgstr "Barva ozvěny: horní propust, tenčí (Hz, 0 = vypnuto):"
+
+msgid "Tape wobble (%):"
+msgstr "Kolísání pásku (%):"
+
+msgid "Pitch change on every repeat (semitones):"
+msgstr "Změna výšky při každém zopakování (půltóny):"
+
+msgid "Headphone mode (binaural time difference between ears)"
+msgstr "Režim pro sluchátka (binaurální časový rozdíl mezi ušima)"
+
+msgid "Ping-pong echo (alternating left and right)"
+msgstr "Ping-pong ozvěna (střídavě vlevo a vpravo)"
+
+msgid "&Enable harmonizer"
+msgstr "&Zapnout harmonizér"
+
+msgid "Apply also to NVDA &sounds (mono sounds only)"
+msgstr "Použít i na &zvuky NVDA (jen mono zvuky)"
+
+msgid "&Instant preview - every change is heard immediately"
+msgstr "&Okamžitý náhled – každá změna je hned slyšet"
+
+msgid "Harmony - voices"
+msgstr "Harmonie – hlasy"
+
+msgid "&Harmony preset:"
+msgstr "Preset &harmonie:"
+
+msgid "Save harmony as custom preset..."
+msgstr "Uložit harmonii jako vlastní preset..."
+
+msgid "Delete custom harmony preset"
+msgstr "Smazat vlastní preset harmonie"
+
+msgid "Edited &voice:"
+msgstr "Upravovaný &hlas:"
+
+msgid "Voice is &active"
+msgstr "Hlas je &aktivní"
+
+msgid "Space - stereo environment"
+msgstr "Prostor – stereo prostředí"
+
+msgid "E&nvironment preset:"
+msgstr "Preset p&rostředí:"
+
+msgid "Save environment as custom preset..."
+msgstr "Uložit prostředí jako vlastní preset..."
+
+msgid "Delete custom environment preset"
+msgstr "Smazat vlastní preset prostředí"
+
+msgid "Echo effects"
+msgstr "Efekty ozvěny"
+
+msgid "E&cho preset:"
+msgstr "Preset o&zvěny:"
+
+msgid "Save echo as custom preset..."
+msgstr "Uložit ozvěnu jako vlastní preset..."
+
+msgid "Delete custom echo preset"
+msgstr "Smazat vlastní preset ozvěny"
+
+msgid "Echo type:"
+msgstr "Typ ozvěny:"
+
+msgid "General"
+msgstr "Obecné"
+
+msgid "&Master volume (%):"
+msgstr "Celková hlasitost (%):"
+
+msgid "Automatic level (keeps the same loudness with more voices)"
+msgstr "Automatická úroveň (stejná hlasitost i s více hlasy)"
+
+msgid "Align the original voice with the harmony voices"
+msgstr "Sladit původní hlas s harmonickými hlasy"
+
+msgid "Pitch shifter window (ms, larger = smoother, more latency):"
+msgstr "Okno posunu výšky (ms, větší = hladší, ale větší zpoždění):"
+
+msgid "Maximum decay after speech ends (ms, 0 = cut off):"
+msgstr "Maximální doznívání po konci řeči (ms, 0 = useknout):"
+
+msgid "&Test harmonizer"
+msgstr "&Vyzkoušet harmonizér"
+
+msgid "Preset name:"
+msgstr "Název presetu:"
+
+msgid "Save harmony preset"
+msgstr "Uložit preset harmonie"
+
+msgid "Select a custom harmony preset first."
+msgstr "Nejdříve vyberte vlastní preset harmonie."
+
+msgid "Delete preset {name}?"
+msgstr "Smazat preset {name}?"
+
+msgid "Save environment preset"
+msgstr "Uložit preset prostředí"
+
+msgid "Select a custom environment preset first."
+msgstr "Nejdříve vyberte vlastní preset prostředí."
+
+msgid "Save echo preset"
+msgstr "Uložit preset ozvěny"
+
+msgid "Select a custom echo preset first."
+msgstr "Nejdříve vyberte vlastní preset ozvěny."
+
+msgid "This is a test of the harmonizer. One, two, three, four, five. The quick brown fox jumps over the lazy dog."
+msgstr "Toto je zkouška harmonizéru. Jedna, dva, tři, čtyři, pět. Příliš žluťoučký kůň úpěl ďábelské ódy."
