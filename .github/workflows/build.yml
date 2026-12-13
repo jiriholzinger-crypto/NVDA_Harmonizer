@@ -2,9 +2,11 @@
 #
 # * every push / pull request: tests on Python 3.11 (32-bit NVDA) and 3.13 (64-bit NVDA 2026),
 #   then the add-on is built and attached to the run as an artifact
-# * push of a tag v1.2.3: the same, plus a GitHub release with the .nvda-addon,
-#   its SHA256 (needed for the NVDA Add-on Store) and notes from changelog.md
-# * "Run workflow" button: build a test package with any version number
+# * push of a tag v1.2.3, or a release published on the GitHub web page: the same,
+#   plus the .nvda-addon, its SHA256 (needed for the NVDA Add-on Store) and notes from
+#   changelog.md attached to the release (an existing release is updated)
+# * "Run workflow" button: builds the package; with "Publish a release" ticked it creates
+#   the release v<version from addon/manifest.ini> (and its tag) on the chosen branch
 
 name: Build and release
 
@@ -13,15 +15,26 @@ on:
     branches: ["**"]
     tags: ["v*"]
   pull_request:
+  release:
+    types: [published]
   workflow_dispatch:
     inputs:
+      publish:
+        description: "Publish a release (tag v + version from addon/manifest.ini)"
+        type: boolean
+        required: false
+        default: false
       version:
-        description: "Version for a test build (empty = version from manifest.ini)"
+        description: "Version for a test build only (empty = version from manifest.ini)"
         required: false
         default: ""
 
 permissions:
   contents: read
+
+concurrency:
+  group: ${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: false
 
 jobs:
   test:
@@ -60,7 +73,7 @@ jobs:
         run: python buildTools/release.py --check-tag "${GITHUB_REF_NAME}"
       - name: Build
         id: build
-        run: python buildTools/build.py --strict ${{ github.event.inputs.version && format('--version {0}', github.event.inputs.version) || '' }}
+        run: python buildTools/build.py --strict ${{ (github.event.inputs.version && !inputs.publish) && format('--version {0}', github.event.inputs.version) || '' }}
       - name: Upload package
         uses: actions/upload-artifact@v4
         with:
@@ -74,7 +87,7 @@ jobs:
   release:
     name: Publish GitHub release
     needs: build
-    if: startsWith(github.ref, 'refs/tags/v')
+    if: startsWith(github.ref, 'refs/tags/v') || (github.event_name == 'workflow_dispatch' && inputs.publish)
     runs-on: ubuntu-latest
     permissions:
       contents: write
@@ -86,9 +99,11 @@ jobs:
           path: dist
       - name: Release notes from changelog.md
         run: python buildTools/release.py --notes "${{ needs.build.outputs.version }}" --sha256 "${{ needs.build.outputs.sha256 }}" > release-notes.md
-      - name: Create release
+      - name: Create or update the release
         uses: softprops/action-gh-release@v2
         with:
+          tag_name: v${{ needs.build.outputs.version }}
+          target_commitish: ${{ github.sha }}
           name: Harmonizer ${{ needs.build.outputs.version }}
           body_path: release-notes.md
           files: |
