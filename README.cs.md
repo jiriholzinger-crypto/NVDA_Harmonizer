@@ -41,7 +41,7 @@ release.bat / release.sh    vydání verze
 
 ## Sestavení na vlastním počítači
 
-Windows: poklepejte na `build.bat` (nebo `build.bat --version 1.4.0`). Linux/macOS: `./build.sh`.
+Windows: poklepejte na `build.bat` (nebo `build.bat --version 3.2`). Linux/macOS: `./build.sh`.
 
 Výsledek je ve složce `dist/`:
 
@@ -52,37 +52,6 @@ Výsledek je ve složce `dist/`:
 `--strict` ukončí sestavení chybou, když v některém překladu chybí řetězec.
 
 Testy: `py -3 -m pip install numpy` a pak `test.bat` (nebo `./test.sh`).
-
-## Publikování na GitHubu
-
-### Jednorázově
-
-1. Na GitHubu vytvořte prázdný repozitář `harmonizer`.
-2. V této složce:
-   ```
-   git init -b main
-   git add .
-   git commit -m "Harmonizer 1.3.0"
-   git remote add origin https://github.com/UZIVATEL/harmonizer.git
-   git push -u origin main
-   git tag -a v1.3.0 -m "Harmonizer 1.3.0"
-   git push origin v1.3.0
-   ```
-3. V repozitáři: Settings › Actions › General › Workflow permissions – ponechte výchozí; workflow si oprávnění k vytvoření release žádá sám.
-
-### Každá další verze
-
-1. Do `changelog.md` připište nahoru oddíl `## 1.4.0` se seznamem změn a vše commitněte.
-2. Spusťte `release.bat 1.4.0` (nebo `./release.sh 1.4.0`). Skript zapíše verzi do manifestu, sestaví a otestuje doplněk, vytvoří commit a tag `v1.4.0` a pushne je.
-3. GitHub Actions spustí testy, sestaví balíček a založí **Release** s `.nvda-addon`, kontrolním součtem a poznámkami z changelogu.
-
-Každý push i pull request se automaticky otestuje a sestaví; hotový balíček najdete u běhu v záložce Actions (Artifacts). Tlačítkem *Run workflow* lze sestavit zkušební balíček s libovolným číslem verze.
-
-Adresa doplňku v manifestu se při sestavení na GitHubu nastaví podle repozitáře, ve kterém workflow běží.
-
-### NVDA Add-on Store
-
-Po vydání release otevřete na [nvaccess/addon-datastore](https://github.com/nvaccess/addon-datastore) formulář *Add-on registration* (Issues › New issue) a vyplňte odkaz na soubor `.nvda-addon` z release. Kontrolní součet je v souboru `.sha256` a v poznámkách k release.
 
 ## Překlady
 

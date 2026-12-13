@@ -41,7 +41,7 @@ release.bat / release.sh    publish a version
 
 ## Building on your own computer
 
-Windows: double-click `build.bat` (or run `build.bat --version 1.4.0`). Linux/macOS: `./build.sh`.
+Windows: double-click `build.bat` (or run `build.bat --version 3.2`). Linux/macOS: `./build.sh`.
 
 The output is in the `dist/` folder:
 
@@ -52,37 +52,6 @@ The output is in the `dist/` folder:
 `--strict` makes the build fail when a string is missing in any translation.
 
 Tests: `py -3 -m pip install numpy`, then `test.bat` (or `./test.sh`).
-
-## Publishing on GitHub
-
-### One-time setup
-
-1. Create an empty repository named `harmonizer` on GitHub.
-2. In this folder:
-   ```
-   git init -b main
-   git add .
-   git commit -m "Harmonizer 1.3.0"
-   git remote add origin https://github.com/USERNAME/harmonizer.git
-   git push -u origin main
-   git tag -a v1.3.0 -m "Harmonizer 1.3.0"
-   git push origin v1.3.0
-   ```
-3. In the repository, leave Settings › Actions › General › Workflow permissions at the default; the workflow requests the permission to create releases itself.
-
-### Every new version
-
-1. Add a section `## 1.4.0` with the list of changes at the top of `changelog.md` and commit everything.
-2. Run `release.bat 1.4.0` (or `./release.sh 1.4.0`). The script writes the version into the manifest, builds and tests the add-on, creates a commit and the tag `v1.4.0` and pushes them.
-3. GitHub Actions runs the tests, builds the package and creates a **Release** with the `.nvda-addon`, its checksum and the notes from the changelog.
-
-Every push and pull request is tested and built automatically; the finished package is attached to the run in the Actions tab (Artifacts). The *Run workflow* button builds a test package with any version number.
-
-When the add-on is built on GitHub, the add-on URL in the manifest is set to the repository the workflow runs in.
-
-### NVDA Add-on Store
-
-After publishing a release, open the *Add-on registration* form at [nvaccess/addon-datastore](https://github.com/nvaccess/addon-datastore) (Issues › New issue) and enter the link to the `.nvda-addon` file from the release. The checksum is in the `.sha256` file and in the release notes.
 
 ## Translations
 

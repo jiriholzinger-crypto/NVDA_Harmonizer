@@ -1,5 +1,10 @@
 # Changelog – Harmonizér pro NVDA
 
+## 3.1
+
+- První vydání na GitHubu: obsahuje vše z verzí 1.0.0 až 1.3.0 (harmonie, prostorová prostředí, efekty ozvěny, okamžitý náhled, původní hlas po instalaci).
+- Automatické sestavení, testy a vydávání přes GitHub Actions.
+
 ## 1.3.0
 
 - Nová vrstva **efektů ozvěny** (31 presetů), kterou lze kombinovat s jakoukoli harmonií a prostředím: klasické ozvěny, ping-pong, rytmické (trioly, tečkovaný rytmus, skákající míček), pásková ozvěna, space echo se třemi hlavami, dub delay, telefonní a rozhlasová ozvěna, kovová ozvěna, nekonečná ozvěna.
