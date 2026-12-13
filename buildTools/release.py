@@ -71,8 +71,8 @@ def main():
 			print("SHA256: `%s`" % a.sha256)
 		return
 
-	if not a.version or not re.match(r"^\d+\.\d+\.\d+$", a.version):
-		sys.exit("Usage: release.py 1.4.0   (version in the form X.Y.Z)")
+	if not a.version or not re.match(r"^\d+\.\d+(\.\d+)?$", a.version):
+		sys.exit("Usage: release.py 1.4.0   (version in the form X.Y or X.Y.Z)")
 	v = a.version
 	if git("status", "--porcelain", capture=True).strip():
 		sys.exit("Commit or stash your changes first (git status is not clean).")
